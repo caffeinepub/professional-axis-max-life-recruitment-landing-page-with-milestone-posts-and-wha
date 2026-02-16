@@ -1,0 +1,240 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-16T09:59:52.420Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 8,
+    "implemented": 8,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a high-quality, single-page professional landing page for Axis Max Life recruitment using the provided script content as the main page copy (headline, intro, who we are looking for, quote, and closing CTA). All user-facing text must be in English.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/src/components/sections/EligibilitySection.tsx",
+          "frontend/src/components/sections/ClosingCtaSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/src/components/sections/EligibilitySection.tsx",
+          "frontend/src/components/sections/ClosingCtaSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Display each milestone as a separate post/card with its own details and a prominent “Apply Now” button. Milestones to include: Onboarding (₹1,500 IRDAI Registration, Training & License; Day 1; Status: Candidate), Activation (₹1.5 Lacs Business; Within 48 Hours; Status: Licensed Agent), AAP (₹5 Lacs Business; 3 Months; Status: Permanent Role), ADM (₹8 Lacs Business; 4 Months), FBA (₹15 Lacs Business; 6 Months; Status: Agency Owner).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+          "frontend/src/components/milestones/MilestoneCard.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+          "frontend/src/components/milestones/MilestoneCard.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Configure each “Apply Now” button to open a WhatsApp chat link to the phone number 918829921156 and prefill a message that references the selected milestone (e.g., includes the milestone name).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/lib/whatsapp.ts",
+          "frontend/src/components/milestones/MilestoneCard.tsx",
+          "frontend/src/components/sections/ClosingCtaSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/lib/whatsapp.ts",
+          "frontend/src/components/milestones/MilestoneCard.tsx",
+          "frontend/src/components/sections/ClosingCtaSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Add Axis Max Life branding to the page header/hero area by using a logo image asset. If the real logo file is not provided, use a clearly-labeled placeholder logo image that fits the layout and can be swapped later without redesigning the page.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/branding/HeaderBrand.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/branding/HeaderBrand.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Apply a coherent, professional visual theme across the landing page (color palette, typography, spacing, card/button styles) suitable for a financial/insurance recruitment page. Avoid blue & purple as dominant colors unless explicitly needed; choose a different primary accent (e.g., deep red/maroon with neutrals) and keep it consistent.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/tailwind.config.js"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/tailwind.config.js"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Add basic SEO and sharing-friendly metadata for the landing page (page title and description) aligned with the headline and Axis Max Life recruitment message.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/index.html"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Add a footer section that clearly displays the WhatsApp contact number (918829921156) and includes a secondary WhatsApp link that opens a general inquiry message (not tied to a milestone).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/sections/FooterContact.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/src/lib/whatsapp.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/sections/FooterContact.tsx",
+          "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "frontend/src/lib/whatsapp.ts"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add the required generated images as static assets under frontend/public/assets/generated and render them in the landing page where appropriate (logo in header/hero; optional hero background if provided).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png",
+          "frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png",
+          "frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png",
+          "frontend/src/pages/RecruitmentLandingPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png",
+    "frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/branding/HeaderBrand.tsx",
+    "frontend/src/components/milestones/MilestoneCard.tsx",
+    "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+    "frontend/src/components/sections/ClosingCtaSection.tsx",
+    "frontend/src/components/sections/EligibilitySection.tsx",
+    "frontend/src/components/sections/FooterContact.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/whatsapp.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/RecruitmentLandingPage.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "kind": "build_request",
+  "title": "Professional Axis Max Life recruitment landing page with milestone posts and WhatsApp Apply CTA",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a high-quality, single-page professional landing page for Axis Max Life recruitment using the provided script content as the main page copy (headline, intro, who we are looking for, quote, and closing CTA). All user-facing text must be in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-4"
+        ],
+        "quotes": [
+          "Make a high quality landing page",
+          "Subject: Turn your experience into a Legacy with Axis Max Life 💼\n​Hello,\n​Are you a retired professional looking for a second innings? Or a businessman looking to diversify your portfolio? ..."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page renders as a single, cohesive page with clearly separated sections (hero/introduction, roadmap/milestones, eligibility/audience, closing CTA).",
+        "The provided script’s key points are present on the page (second innings/businessman intro, structured path to owning an agency, who we are looking for, inspirational quote, and invitation to schedule a discovery call).",
+        "All visible text is in English (no placeholder lorem ipsum)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Display each milestone as a separate post/card with its own details and a prominent “Apply Now” button. Milestones to include: Onboarding (₹1,500 IRDAI Registration, Training & License; Day 1; Status: Candidate), Activation (₹1.5 Lacs Business; Within 48 Hours; Status: Licensed Agent), AAP (₹5 Lacs Business; 3 Months; Status: Permanent Role), ADM (₹8 Lacs Business; 4 Months), FBA (₹15 Lacs Business; 6 Months; Status: Agency Owner).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6",
+          "msg-11"
+        ],
+        "quotes": [
+          "Position Milestone / Target Timeline Status\nOnboarding ₹1,500 (IRDAI Registration, Training & License) Day 1 Candidate\nActivation ₹1.5 Lacs Business Within 48 Hours Licensed Agent\nAAP ₹5 Lacs Business 3 Months Permanent Role\nADM ₹8 Lacs Business 4 Months Permanent Role\nFBA ₹15 Lacs Business 6 Months Agency Owner",
+          "I want each milestone to be treated as a separate post"
+        ]
+      },
+      "acceptanceCriteria": [
+        "There are exactly 5 milestone posts/cards: Onboarding, Activation, AAP, ADM, FBA.",
+        "Each post/card displays: milestone name, target/milestone amount, timeline, and (when provided) status.",
+        "Each post/card includes an “Apply Now” button that is visually consistent and clearly actionable."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Configure each “Apply Now” button to open a WhatsApp chat link to the phone number 918829921156 and prefill a message that references the selected milestone (e.g., includes the milestone name).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "And massage received me on whatsApp according to post on my whatsApp no 918829921156"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking “Apply Now” opens WhatsApp (web/app depending on device) addressed to 918829921156.",
+        "The WhatsApp message is prefilled and includes the selected milestone name (Onboarding/Activation/AAP/ADM/FBA).",
+        "No unsupported WhatsApp API/integration is required; the feature works via a standard wa.me or whatsapp:// URL."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add Axis Max Life branding to the page header/hero area by using a logo image asset. If the real logo file is not provided, use a clearly-labeled placeholder logo image that fits the layout and can be swapped later without redesigning the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Page look like professional approach with axis max life logo"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A logo is displayed in a standard location (top navigation/header or hero).",
+        "The logo renders crisply and is responsive (does not overflow on mobile).",
+        "The implementation uses a static image asset that can be replaced later with the actual logo file."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Apply a coherent, professional visual theme across the landing page (color palette, typography, spacing, card/button styles) suitable for a financial/insurance recruitment page. Avoid blue & purple as dominant colors unless explicitly needed; choose a different primary accent (e.g., deep red/maroon with neutrals) and keep it consistent.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Page look like professional approach"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page has consistent typography hierarchy (H1/H2/body), spacing, and component styling.",
+        "Color palette is consistent across sections; dominant colors are not blue & purple.",
+        "Milestone cards and CTAs look polished and aligned with a corporate/professional aesthetic."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add basic SEO and sharing-friendly metadata for the landing page (page title and description) aligned with the headline and Axis Max Life recruitment message.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Subject: Turn your experience into a Legacy with Axis Max Life 💼"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Browser tab title reflects the recruitment headline (or close variant).",
+        "Meta description succinctly describes the opportunity (second innings / agency ownership path)."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a footer section that clearly displays the WhatsApp contact number (918829921156) and includes a secondary WhatsApp link that opens a general inquiry message (not tied to a milestone).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "my whatsApp no 918829921156"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays the WhatsApp number in readable format.",
+        "Footer includes a clickable WhatsApp link that opens a prefilled general inquiry message.",
+        "Footer is responsive and does not clutter the main CTA flow."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add the required generated images as static assets under frontend/public/assets/generated and render them in the landing page where appropriate (logo in header/hero; optional hero background if provided).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "axis max life logo"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored under frontend/public/assets/generated.",
+        "The page references these assets directly from the frontend (no backend routing for images)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not implement unsupported WhatsApp integrations (no WhatsApp Business API, no server-side messaging). Use a standard WhatsApp deep link with prefilled text instead.",
+    "Do not edit files under frontend/src/components/ui or any other immutable paths listed in SYSTEM_CONTEXT; compose them instead.",
+    "Keep the solution as a single-page landing page; do not introduce multi-page routing unless required for the landing page to function."
+  ],
+  "nonGoals": [
+    "Building a full job application form with file uploads or resume parsing.",
+    "Implementing user accounts/authentication or an admin dashboard for editing posts.",
+    "Integrating third-party analytics, email delivery, or CRM systems."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Axis Max Life logo placeholder mark with clean corporate styling (axis-max-life-logo-placeholder.dim_512x512.png)",
+      "Abstract corporate hero background with subtle geometric shapes and neutral tones (axis-max-life-hero-bg.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

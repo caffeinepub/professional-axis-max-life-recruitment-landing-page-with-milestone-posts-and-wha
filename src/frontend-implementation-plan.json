@@ -1,0 +1,203 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Axis Max Life recruitment single-page landing with milestone cards and WhatsApp CTA",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a single-page, English-only Axis Max Life recruitment landing page using the provided script content as the primary copy with clearly separated sections.",
+      "acceptanceCriteria": [
+        "Landing page renders as a single, cohesive page with clearly separated sections (hero/introduction, roadmap/milestones, eligibility/audience, closing CTA).",
+        "The provided script’s key points are present on the page (second innings/businessman intro, structured path to owning an agency, who we are looking for, inspirational quote, and invitation to schedule a discovery call).",
+        "All visible text is in English (no placeholder lorem ipsum)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app root component that renders the single-page landing experience (no multi-page routing) and wires in the main landing page component."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "create",
+          "description": "Implement the single-page landing layout and section structure using the provided script copy as the on-page content (hero/introduction, milestones roadmap, eligibility/audience, quote, closing CTA). Use shadcn-ui composed components (e.g., Card/Button/Typography patterns) to keep the page professional—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/EligibilitySection.tsx",
+          "operation": "create",
+          "description": "Create a focused section component to present 'who we are looking for' audience/eligibility content in clear bullet points and concise paragraphs. Compose with shadcn-ui primitives where helpful—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/ClosingCtaSection.tsx",
+          "operation": "create",
+          "description": "Create the closing CTA section that reiterates the opportunity and invites the user to schedule a discovery call, linking to WhatsApp via the shared WhatsApp link utility. Compose with shadcn-ui Button for consistent CTAs—verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Render exactly five milestone posts/cards with details and a prominent, consistent “Apply Now” button on each.",
+      "acceptanceCriteria": [
+        "There are exactly 5 milestone posts/cards: Onboarding, Activation, AAP, ADM, FBA.",
+        "Each post/card displays: milestone name, target/milestone amount, timeline, and (when provided) status.",
+        "Each post/card includes an “Apply Now” button that is visually consistent and clearly actionable."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+          "operation": "create",
+          "description": "Create a milestones section that maps a fixed in-code list of the 5 required milestones into separate post/card UIs with name, amount, timeline, and optional status, each including a prominent Apply Now button. Use shadcn-ui Card and Button for polished, consistent styling—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/milestones/MilestoneCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable milestone post/card component that displays the milestone fields and renders the consistent Apply Now button styling. Use shadcn-ui Card/Button/Badge (as applicable) by composition—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the MilestoneCardsSection into the landing page 'roadmap/milestones' area and ensure ordering matches: Onboarding, Activation, AAP, ADM, FBA."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Make each milestone’s “Apply Now” button open WhatsApp to 918829921156 with a prefilled message referencing that milestone.",
+      "acceptanceCriteria": [
+        "Clicking “Apply Now” opens WhatsApp (web/app depending on device) addressed to 918829921156.",
+        "The WhatsApp message is prefilled and includes the selected milestone name (Onboarding/Activation/AAP/ADM/FBA).",
+        "No unsupported WhatsApp API/integration is required; the feature works via a standard wa.me or whatsapp:// URL."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/lib/whatsapp.ts",
+          "operation": "create",
+          "description": "Add a small utility to generate standard WhatsApp deep links (wa.me) for phone 918829921156 with URL-encoded prefilled text; support milestone-specific message generation (must include the milestone name) and a general inquiry message."
+        },
+        {
+          "path": "frontend/src/components/milestones/MilestoneCard.tsx",
+          "operation": "modify",
+          "description": "Update Apply Now button behavior to use the WhatsApp link utility to open a wa.me link with prefilled text including the milestone name (Onboarding/Activation/AAP/ADM/FBA). Use shadcn-ui Button as the clickable element—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/ClosingCtaSection.tsx",
+          "operation": "modify",
+          "description": "Ensure the closing CTA uses the WhatsApp link utility for the discovery call prompt, while keeping the milestone-specific messages exclusive to milestone cards."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add Axis Max Life branding in the header/hero using a static logo image asset (placeholder if needed) that is responsive and swappable.",
+      "acceptanceCriteria": [
+        "A logo is displayed in a standard location (top navigation/header or hero).",
+        "The logo renders crisply and is responsive (does not overflow on mobile).",
+        "The implementation uses a static image asset that can be replaced later with the actual logo file."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/branding/HeaderBrand.tsx",
+          "operation": "create",
+          "description": "Create a simple header/hero brand component that renders the logo image from frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png with responsive sizing and accessible alt text."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire HeaderBrand into the top of the landing page hero area so the logo is visible immediately and aligns with the professional layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Apply a coherent professional theme (non-blue/purple dominant) with consistent typography, spacing, and polished card/button styling across the landing page.",
+      "acceptanceCriteria": [
+        "The page has consistent typography hierarchy (H1/H2/body), spacing, and component styling.",
+        "Color palette is consistent across sections; dominant colors are not blue & purple.",
+        "Milestone cards and CTAs look polished and aligned with a corporate/professional aesthetic."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define/override global theme tokens (CSS variables consumed by Tailwind/shadcn-ui) to use a professional maroon/deep-red primary accent with neutral backgrounds, ensuring blue/purple are not dominant."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "modify",
+          "description": "Apply consistent Tailwind-based layout/typography spacing across all sections (hero, milestones, eligibility, quote, CTA, footer), ensuring cards and buttons share a unified visual system. Compose with shadcn-ui components for consistent styles—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions only as needed to support the professional palette/typography (while relying primarily on CSS variables), avoiding introducing blue/purple as dominant theme values."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add basic SEO/share-friendly metadata (title and meta description) aligned with the recruitment headline and message.",
+      "acceptanceCriteria": [
+        "Browser tab title reflects the recruitment headline (or close variant).",
+        "Meta description succinctly describes the opportunity (second innings / agency ownership path)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the document title (if needed) to match the recruitment headline and add a meta description summarizing the second-innings opportunity and structured path to agency ownership."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add a responsive footer showing WhatsApp number 918829921156 and a secondary general-inquiry WhatsApp link.",
+      "acceptanceCriteria": [
+        "Footer displays the WhatsApp number in readable format.",
+        "Footer includes a clickable WhatsApp link that opens a prefilled general inquiry message.",
+        "Footer is responsive and does not clutter the main CTA flow."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/FooterContact.tsx",
+          "operation": "create",
+          "description": "Create a footer component that displays the WhatsApp contact number (918829921156) and includes a secondary WhatsApp link using the shared WhatsApp utility for a general inquiry message. Use shadcn-ui Button/Link styling patterns as needed—verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire FooterContact to the bottom of the landing page, ensuring spacing and responsiveness so it supports (but does not compete with) the main CTA."
+        },
+        {
+          "path": "frontend/src/lib/whatsapp.ts",
+          "operation": "modify",
+          "description": "Add/confirm support for generating a general inquiry WhatsApp message link (not tied to a milestone) for use in the footer."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Store required generated images under frontend/public/assets/generated and render them appropriately (logo in header/hero; optional hero background).",
+      "acceptanceCriteria": [
+        "Generated images are stored under frontend/public/assets/generated.",
+        "The page references these assets directly from the frontend (no backend routing for images)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated placeholder logo asset at the exact path frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png for use in the header/hero branding."
+        },
+        {
+          "path": "frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated abstract hero background asset at the exact path frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png for optional use behind the hero section."
+        },
+        {
+          "path": "frontend/src/pages/RecruitmentLandingPage.tsx",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/axis-max-life-hero-bg.dim_1920x1080.png as a hero background (subtle, non-distracting) and ensure the logo from frontend/public/assets/generated/axis-max-life-logo-placeholder.dim_512x512.png is rendered in the header/hero via HeaderBrand."
+        }
+      ]
+    }
+  ]
+}

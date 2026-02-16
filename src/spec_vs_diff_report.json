@@ -1,0 +1,65 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-16T09:59:52.417Z",
+  "summary": "Single-page recruitment landing page is implemented with hero, milestone cards, eligibility, closing CTA, footer, WhatsApp deep links, and SEO metadata. However, several unrequested features were added (Internet Identity/auth scaffolding, react-query actor hooks, Caffeine.ai attribution), and one milestone’s status appears to be incorrectly added compared to the spec.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Added Internet Identity authentication/provider and related hooks (implies user identity/auth capability) despite non-goal explicitly excluding user accounts/authentication.",
+      "reason": "BuildRequest non-goal: no user accounts/authentication; diff introduces AuthClient/InternetIdentityProvider and identity-aware actor creation.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Added React Query-based backend actor/query infrastructure even though the landing page is static and backend has no methods.",
+      "reason": "Not requested by BuildRequest; introduces extra complexity outside landing page requirements.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useQueries.ts",
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Footer includes “Built with caffeine.ai” attribution link with UTM tracking.",
+      "reason": "Not requested by BuildRequest and could be considered extraneous/marketing content on a professional recruitment landing page.",
+      "evidence": [
+        "frontend/src/components/sections/FooterContact.tsx"
+      ]
+    },
+    {
+      "description": "Milestone ADM card includes a Status value (“Permanent Role”) even though the requirement list does not provide a status for ADM.",
+      "reason": "REQ-2 specifies status should be shown only “when provided”; ADM’s status was not provided in the milestone list, but was added in code.",
+      "evidence": [
+        "frontend/src/components/milestones/MilestoneCardsSection.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/branding/HeaderBrand.tsx",
+    "frontend/src/components/milestones/MilestoneCard.tsx",
+    "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+    "frontend/src/components/sections/ClosingCtaSection.tsx",
+    "frontend/src/components/sections/EligibilitySection.tsx",
+    "frontend/src/components/sections/FooterContact.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/whatsapp.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/RecruitmentLandingPage.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

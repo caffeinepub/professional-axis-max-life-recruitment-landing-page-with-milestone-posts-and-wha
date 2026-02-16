@@ -1,0 +1,161 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-high-quality-single-page-professional-landing-page-for-axis-max-life-recruitment-using-the-provided-script-content-as-the-main-page-copy-headline-intro-who-we-are-looking-for-quote-and-closing-cta-all-user-facing-text-must-be-in-english",
+      "featureTitle": "Create a high-quality, single-page professional landing page for Axis Max Life recruitment using the provided script content as the main page copy (headline, intro, who we are looking for, quote, and closing CTA). All user-facing text must be in English.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/sections/ClosingCtaSection.tsx",
+        "frontend/src/components/sections/EligibilitySection.tsx",
+        "frontend/src/pages/RecruitmentLandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-each-milestone-as-a-separate-post-card-with-its-own-details-and-a-prominent-apply-now-button-milestones-to-include-onboarding-1-500-irdai-registration-training-license-day-1-status-candidate-activation-1-5-lacs-business-within-48-hours-status-licensed-agent-aap-5-lacs-business-3-months-status-permanent-role-adm-8-lacs-business-4-months-fba-15-lacs-business-6-months-status-agency-owner",
+      "featureTitle": "Display each milestone as a separate post/card with its own details and a prominent “Apply Now” button. Milestones to include: Onboarding (₹1,500 IRDAI Registration, Training & License; Day 1; Status: Candidate), Activation (₹1.5 Lacs Business; Within 48 Hours; Status: Licensed Agent), AAP (₹5 Lacs Business; 3 Months; Status: Permanent Role), ADM (₹8 Lacs Business; 4 Months), FBA (₹15 Lacs Business; 6 Months; Status: Agency Owner).",
+      "files": [
+        "frontend/src/components/milestones/MilestoneCard.tsx",
+        "frontend/src/components/milestones/MilestoneCardsSection.tsx",
+        "frontend/src/pages/RecruitmentLandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-configure-each-apply-now-button-to-open-a-whatsapp-chat-link-to-the-phone-number-918829921156-and-prefill-a-message-that-references-the-selected-milestone-e-g-includes-the-milestone-name",
+      "featureTitle": "Configure each “Apply Now” button to open a WhatsApp chat link to the phone number 918829921156 and prefill a message that references the selected milestone (e.g., includes the milestone name).",
+      "files": [
+        "frontend/src/components/milestones/MilestoneCard.tsx",
+        "frontend/src/components/sections/ClosingCtaSection.tsx",
+        "frontend/src/lib/whatsapp.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-axis-max-life-branding-to-the-page-header-hero-area-by-using-a-logo-image-asset-if-the-real-logo-file-is-not-provided-use-a-clearly-labeled-placeholder-logo-image-that-fits-the-layout-and-can-be-swapped-later-without-redesigning-the-page",
+      "featureTitle": "Add Axis Max Life branding to the page header/hero area by using a logo image asset. If the real logo file is not provided, use a clearly-labeled placeholder logo image that fits the layout and can be swapped later without redesigning the page.",
+      "files": [
+        "frontend/src/components/branding/HeaderBrand.tsx",
+        "frontend/src/pages/RecruitmentLandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-coherent-professional-visual-theme-across-the-landing-page-color-palette-typography-spacing-card-button-styles-suitable-for-a-financial-insurance-recruitment-page-avoid-blue-purple-as-dominant-colors-unless-explicitly-needed-choose-a-different-primary-accent-e-g-deep-red-maroon-with-neutrals-and-keep-it-consistent",
+      "featureTitle": "Apply a coherent, professional visual theme across the landing page (color palette, typography, spacing, card/button styles) suitable for a financial/insurance recruitment page. Avoid blue & purple as dominant colors unless explicitly needed; choose a different primary accent (e.g., deep red/maroon with neutrals) and keep it consistent.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/RecruitmentLandingPage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-basic-seo-and-sharing-friendly-metadata-for-the-landing-page-page-title-and-description-aligned-with-the-headline-and-axis-max-life-recruitment-message",
+      "featureTitle": "Add basic SEO and sharing-friendly metadata for the landing page (page title and description) aligned with the headline and Axis Max Life recruitment message.",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-footer-section-that-clearly-displays-the-whatsapp-contact-number-918829921156-and-includes-a-secondary-whatsapp-link-that-opens-a-general-inquiry-message-not-tied-to-a-milestone",
+      "featureTitle": "Add a footer section that clearly displays the WhatsApp contact number (918829921156) and includes a secondary WhatsApp link that opens a general inquiry message (not tied to a milestone).",
+      "files": [
+        "frontend/src/components/sections/FooterContact.tsx",
+        "frontend/src/lib/whatsapp.ts",
+        "frontend/src/pages/RecruitmentLandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-required-generated-images-as-static-assets-under-frontend-public-assets-generated-and-render-them-in-the-landing-page-where-appropriate-logo-in-header-hero-optional-hero-background-if-provided",
+      "featureTitle": "Add the required generated images as static assets under frontend/public/assets/generated and render them in the landing page where appropriate (logo in header/hero; optional hero background if provided).",
+      "files": [
+        "frontend/src/pages/RecruitmentLandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

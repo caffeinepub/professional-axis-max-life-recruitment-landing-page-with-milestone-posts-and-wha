@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main app component that renders the single-page recruitment landing page without routing.",
+  "frontend/src/lib/whatsapp.ts": "Utility functions for generating WhatsApp deep links with prefilled messages for milestone applications and general inquiries, plus phone number formatting.",
+  "frontend/src/components/branding/HeaderBrand.tsx": "Header brand component that displays the Axis Max Life logo with responsive sizing.",
+  "frontend/src/components/milestones/MilestoneCard.tsx": "Reusable milestone card component displaying position details (target, timeline, status) with an Apply Now button that opens WhatsApp.",
+  "frontend/src/components/milestones/MilestoneCardsSection.tsx": "Section component that renders all five milestone cards (Onboarding, Activation, AAP, ADM, FBA) in a responsive grid layout.",
+  "frontend/src/components/sections/EligibilitySection.tsx": "Section displaying the three target audience categories with checkmark icons in a clean card layout.",
+  "frontend/src/components/sections/ClosingCtaSection.tsx": "Closing CTA section with inspirational quote and discovery call button that opens WhatsApp for general inquiries.",
+  "frontend/src/components/sections/FooterContact.tsx": "Footer component displaying formatted WhatsApp contact number, contact button, copyright notice, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/pages/RecruitmentLandingPage.tsx": "Main landing page component composing hero section with background image, key benefits, milestones, eligibility, CTA, and footer sections.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using deep maroon/burgundy primary colors for professional corporate aesthetic in both light and dark modes.",
+  "frontend/index.html": "HTML entry point with SEO-optimized title and meta description for the Axis Max Life recruitment landing page.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as backend has no methods and all landing page data is static."
+}
